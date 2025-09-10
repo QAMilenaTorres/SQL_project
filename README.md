@@ -10,13 +10,6 @@ Vou documentando todos os comandos que aprendo, com exemplos e explicações.
 ### 1️⃣ Tabela `alunos`
 
 ```sql
-CREATE TABLE alunos (
-    id INT PRIMARY KEY AUTO_INCREMENT, -- Identificador único
-    nome VARCHAR(50) NOT NULL,         -- Nome do aluno
-    idade INT,                         -- Idade do aluno
-    nota_portugues DECIMAL(5,2),       -- Nota de português
-    bolsa BOOLEAN DEFAULT FALSE        -- Indica se tem bolsa
-);
 
 CREATE TABLE usuarios (
     id INT PRIMARY KEY AUTO_INCREMENT,   -- Identificador único do usuário
